@@ -107,7 +107,7 @@ const Dashboard = () => {
                             height: 700,
                             width: '100%', // Use full width
                             maxWidth: 1140, // Max width for 3 columns (380*3)
-                            overflowX: 'hidden',
+                            overflowX: 'hidden', // Prevent horizontal scrolling
                             outline: 'none'
                         }}
                         cellComponent={Cell}
